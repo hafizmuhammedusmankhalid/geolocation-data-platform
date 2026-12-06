@@ -1,0 +1,7 @@
+PyMySQL
+Unidecode
+haversine
+mysql-connector-python
+pandas
+pymongo
+requests
